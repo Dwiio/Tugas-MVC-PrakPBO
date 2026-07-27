@@ -1,11 +1,11 @@
-# 🚘 Transport & Vehicle Management System (Java Swing MVC)
+# 🚘 Transport Management System (Java Swing MVC)
 
 [![Java](https://img.shields.io/badge/Java-SE-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.oracle.com/java/)
 [![IDE](https://img.shields.io/badge/NetBeans-IDE-1B6AC6?style=for-the-badge&logo=apache-netbeans-ide&logoColor=white)](https://netbeans.apache.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)](#)
 
-> Sistem manajemen operasional armada kendaraan dan pendataan sopir/pengemudi berbasis **Java Desktop (Swing)** menggunakan arsitektur pemisahan kode **Model-View-Controller (MVC)**.
+> Sistem manajemen operasional kendaraan dan pendataan sopir/pengemudi berbasis **Java Desktop (Swing)** menggunakan arsitektur pemisahan kode **Model-View-Controller (MVC)**.
 
 ---
 
